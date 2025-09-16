@@ -13,8 +13,7 @@ const renderWeatherCards = (cities) => {
                 <div class="card-title">${city}<sup>${response.code}</sup></div>
                 <div class="card-temperature">${response.temperature}<sup>&#x2103</sup></div>
                 <div class="card-caption">${response.description}</div>
-            </div>
-            `
+            </div>`
         }
     });
 }
